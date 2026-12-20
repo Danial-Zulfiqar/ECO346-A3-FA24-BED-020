@@ -1,7 +1,8 @@
 # ECO346-A3-FA24-BED-020
 
 **ECO346 Data Visualization Techniques for Economists - Assignment 3 (Fall 2026), Section A**
-              Name: **Danial Zulfiar**          |Registration number: **FA24-BED-020** | Language: **Python 3 (Jupyter notebook)** | Focus country: **Bahrain (BHR)**
+          
+|Name: **Danial Zulfiqar**          |Registration number: **FA24-BED-020** | Language: **Python 3 (Jupyter notebook)** | Focus country: **Bahrain (BHR)**
 
 Open `code/a3_solar_maps.ipynb` and run **Kernel > Restart & Run All** . The notebook reads every file directly from
 `https://raw.githubusercontent.com/rafi-amiruddin/DVTE/main/data/...` , writes the four SVG maps into `figures/`, and saves every reported number in `results.json`.
