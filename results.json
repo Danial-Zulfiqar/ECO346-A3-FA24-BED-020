@@ -1,0 +1,375 @@
+{
+  "k": 20,
+  "focus_iso3": "BHR",
+  "focus_name": "Bahrain",
+  "n_map_units": 177,
+  "q1_1_countries_2023": 210,
+  "q1_2_units_with_value": {
+    "ISO_A3": 167,
+    "ISO_A3_EH": 169,
+    "ADM0_A3": 167
+  },
+  "best_key": "ISO_A3_EH",
+  "q1_3_units_without_value": [
+    "French Southern and Antarctic Lands",
+    "Kosovo",
+    "Lesotho",
+    "Northern Cyprus",
+    "Somaliland",
+    "Ukraine",
+    "Western Sahara"
+  ],
+  "q1_3_n_units_without_value": 7,
+  "q1_3_data_rows_without_unit": 41,
+  "q1_3_data_rows_without_unit_list": [
+    [
+      "American Samoa",
+      "ASM"
+    ],
+    [
+      "Antigua and Barbuda",
+      "ATG"
+    ],
+    [
+      "Aruba",
+      "ABW"
+    ],
+    [
+      "Bahrain",
+      "BHR"
+    ],
+    [
+      "Barbados",
+      "BRB"
+    ],
+    [
+      "Bermuda",
+      "BMU"
+    ],
+    [
+      "British Virgin Islands",
+      "VGB"
+    ],
+    [
+      "Cape Verde",
+      "CPV"
+    ],
+    [
+      "Cayman Islands",
+      "CYM"
+    ],
+    [
+      "Comoros",
+      "COM"
+    ],
+    [
+      "Cook Islands",
+      "COK"
+    ],
+    [
+      "Dominica",
+      "DMA"
+    ],
+    [
+      "Faroe Islands",
+      "FRO"
+    ],
+    [
+      "French Guiana",
+      "GUF"
+    ],
+    [
+      "French Polynesia",
+      "PYF"
+    ],
+    [
+      "Gibraltar",
+      "GIB"
+    ],
+    [
+      "Grenada",
+      "GRD"
+    ],
+    [
+      "Guadeloupe",
+      "GLP"
+    ],
+    [
+      "Guam",
+      "GUM"
+    ],
+    [
+      "Hong Kong",
+      "HKG"
+    ],
+    [
+      "Kiribati",
+      "KIR"
+    ],
+    [
+      "Macao",
+      "MAC"
+    ],
+    [
+      "Maldives",
+      "MDV"
+    ],
+    [
+      "Malta",
+      "MLT"
+    ],
+    [
+      "Martinique",
+      "MTQ"
+    ],
+    [
+      "Mauritius",
+      "MUS"
+    ],
+    [
+      "Montserrat",
+      "MSR"
+    ],
+    [
+      "Nauru",
+      "NRU"
+    ],
+    [
+      "Reunion",
+      "REU"
+    ],
+    [
+      "Saint Helena",
+      "SHN"
+    ],
+    [
+      "Saint Kitts and Nevis",
+      "KNA"
+    ],
+    [
+      "Saint Lucia",
+      "LCA"
+    ],
+    [
+      "Saint Pierre and Miquelon",
+      "SPM"
+    ],
+    [
+      "Saint Vincent and the Grenadines",
+      "VCT"
+    ],
+    [
+      "Samoa",
+      "WSM"
+    ],
+    [
+      "Sao Tome and Principe",
+      "STP"
+    ],
+    [
+      "Seychelles",
+      "SYC"
+    ],
+    [
+      "Singapore",
+      "SGP"
+    ],
+    [
+      "Tonga",
+      "TON"
+    ],
+    [
+      "Turks and Caicos Islands",
+      "TCA"
+    ],
+    [
+      "United States Virgin Islands",
+      "VIR"
+    ]
+  ],
+  "check_Ukraine": [
+    [
+      "UKR",
+      NaN
+    ]
+  ],
+  "check_Lesotho": [
+    [
+      "LSO",
+      NaN
+    ]
+  ],
+  "q1_3_iso_a3_is_minus99": [
+    [
+      "Norway",
+      "-99",
+      "NOR",
+      "NOR"
+    ],
+    [
+      "France",
+      "-99",
+      "FRA",
+      "FRA"
+    ],
+    [
+      "Northern Cyprus",
+      "-99",
+      "-99",
+      "CYN"
+    ],
+    [
+      "Somaliland",
+      "-99",
+      "-99",
+      "SOL"
+    ],
+    [
+      "Kosovo",
+      "-99",
+      "-99",
+      "KOS"
+    ]
+  ],
+  "q1_4_focus_value_2023": 0.24,
+  "q1_4_focus_has_map_unit": false,
+  "q2_1_table": [
+    {
+      "CONTINENT": "Asia",
+      "Web Mercator share (%)": 14.4,
+      "Equal Earth share (%)": 23.1,
+      "Difference (pp)": -8.7
+    },
+    {
+      "CONTINENT": "Africa",
+      "Web Mercator share (%)": 10.2,
+      "Equal Earth share (%)": 22.2,
+      "Difference (pp)": -12.0
+    },
+    {
+      "CONTINENT": "North America",
+      "Web Mercator share (%)": 34.6,
+      "Equal Earth share (%)": 18.1,
+      "Difference (pp)": 16.5
+    },
+    {
+      "CONTINENT": "Europe",
+      "Web Mercator share (%)": 31.1,
+      "Equal Earth share (%)": 17.1,
+      "Difference (pp)": 14.0
+    },
+    {
+      "CONTINENT": "South America",
+      "Web Mercator share (%)": 6.4,
+      "Equal Earth share (%)": 13.2,
+      "Difference (pp)": -6.8
+    },
+    {
+      "CONTINENT": "Oceania",
+      "Web Mercator share (%)": 3.3,
+      "Equal Earth share (%)": 6.3,
+      "Difference (pp)": -3.0
+    },
+    {
+      "CONTINENT": "Seven seas (open ocean)",
+      "Web Mercator share (%)": 0.0,
+      "Equal Earth share (%)": 0.0,
+      "Difference (pp)": 0.0
+    }
+  ],
+  "q3_1_data_rows_with_change": 210,
+  "q3_1_n_countries_with_change_on_map": 169,
+  "q3_1_n_fall": 1,
+  "q3_1_n_zero": 20,
+  "q3_1_n_rise": 148,
+  "q3_1_largest_increase": [
+    "Palestine",
+    40.0,
+    0.0,
+    40.0
+  ],
+  "q3_1_top5_increase": [
+    [
+      "Palestine",
+      40.0
+    ],
+    [
+      "Namibia",
+      25.503
+    ],
+    [
+      "Lebanon",
+      22.293
+    ],
+    [
+      "Chile",
+      20.091
+    ],
+    [
+      "El Salvador",
+      20.067
+    ]
+  ],
+  "q3_1_falls": [
+    [
+      "Slovakia",
+      -0.0040000000000000036
+    ]
+  ],
+  "q3_1_focus_change_pp": 0.24,
+  "q3_1_focus_2013_2023": [
+    0.0,
+    0.24
+  ],
+  "q3_1_median_change": 2.06,
+  "q3_1_min_change": [
+    "Slovakia",
+    -0.0040000000000000036
+  ],
+  "bonus_n_circles": 169,
+  "bonus_pop_weighted_share": 4.980127717924333,
+  "bonus_mean_share_unweighted": 4.803976047904192,
+  "bonus_top_pop": [
+    [
+      "IND",
+      1438069596.0,
+      6.017
+    ],
+    [
+      "CHN",
+      1410710000.0,
+      6.177
+    ],
+    [
+      "USA",
+      336755052.0,
+      5.617
+    ],
+    [
+      "IDN",
+      281190067.0,
+      0.203
+    ],
+    [
+      "PAK",
+      247504495.0,
+      6.6
+    ],
+    [
+      "NGA",
+      227882945.0,
+      0.269
+    ],
+    [
+      "BRA",
+      211140729.0,
+      7.15
+    ],
+    [
+      "BGD",
+      171466990.0,
+      1.062
+    ]
+  ],
+  "bonus_nodata_pop_share_pct": 0.4996272169441751
+}

@@ -1,0 +1,9 @@
+geopandas>=1.0
+pyogrio
+shapely
+pyproj
+matplotlib
+pandas
+numpy
+jupyter
+ipykernel
